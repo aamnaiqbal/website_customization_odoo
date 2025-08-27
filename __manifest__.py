@@ -38,10 +38,8 @@
         'views/pages/homepage.xml',
 
         # Footer Components
-        'views/components/footer/footer_base.xml',
-        'views/components/footer/footer_company.xml',
-        'views/components/footer/footer_resources.xml',
-        'views/components/footer/footer_social.xml',
+        'views/components/footer/footer_left_section.xml',
+        'views/components/footer/footer_right_section.xml',
         'views/components/footer/footer_bottom.xml',
         'views/components/footer/footer.xml',
 

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+  <template id="footer_left_section">
+    <div class="brand-section flex flex-col gap-6">
+      
+      <!-- Brand Name -->
+      <h2 class="roboto-condensed text-[44px] font-bold text-white m-0 tracking-[-0.02em] leading-[1.2]">
+        Cravely
+      </h2>
+
+      <!-- Brand Description -->
+      <p class="text-[14px] leading-[1.6] text-white m-0 opacity-90 font-normal">
+        Cravely empowers teams to transform raw data into clear, compelling visuals — making insights easier to share, understand, and act on.
+      </p>
+
+      <!-- Social Icons -->
+      <div class="flex items-center gap-3">
+        
+        <!-- Twitter -->
+        <a href="https://twitter.com/cravely" aria-label="Twitter"
+           class="flex items-center justify-center w-6 h-6 text-white no-underline opacity-80 transition-opacity duration-200 hover:opacity-100">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M23 3a10.9 10.9 0 01-3.14 1.53A4.48 4.48 0 0022.4 1a9.14 9.14 0 01-2.88 1.1 4.52 4.52 0 00-7.69 4.12A12.94 12.94 0 013 2s-4 9 5 13a13.38 13.38 0 01-8 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/>
+          </svg>
+        </a>
+
+        <!-- Instagram -->
+        <a href="https://instagram.com/cravely" aria-label="Instagram"
+           class="flex items-center justify-center w-6 h-6 text-white no-underline opacity-80 transition-opacity duration-200 hover:opacity-100">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M7 2C4.2 2 2 4.2 2 7v10c0 2.8 2.2 5 5 5h10c2.8 0 5-2.2 5-5V7c0-2.8-2.2-5-5-5H7zm10 2c1.7 0 3 1.3 3 3v10c0 1.7-1.3 3-3 3H7c-1.7 0-3-1.3-3-3V7c0-1.7 1.3-3 3-3h10zm-5 3a5 5 0 100 10 5 5 0 000-10zm0 2a3 3 0 110 6 3 3 0 010-6zm4.8-.9a1.2 1.2 0 11-2.4 0 1.2 1.2 0 012.4 0z"/>
+          </svg>
+        </a>
+
+        <!-- LinkedIn -->
+        <a href="https://linkedin.com/company/cravely" aria-label="LinkedIn"
+           class="flex items-center justify-center w-6 h-6 text-white no-underline opacity-80 transition-opacity duration-200 hover:opacity-100">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M19 0h-14c-2.8 0-5 2.2-5 5v14c0 2.8 2.2 5 5 5h14c2.8 0 5-2.2 5-5v-14c0-2.8-2.2-5-5-5zm-11 19h-3v-10h3v10zm-1.5-11.3c-1 0-1.8-.8-1.8-1.8S5.5 4 6.5 4s1.8.8 1.8 1.8-.8 1.9-1.8 1.9zm13.5 11.3h-3v-5.4c0-1.3-.5-2.2-1.6-2.2-.9 0-1.4.6-1.7 1.2-.1.2-.1.5-.1.8v5.6h-3s.1-9.1 0-10h3v1.4c.4-.6 1.1-1.4 2.7-1.4 2 0 3.5 1.3 3.5 4.1v5.9z"/>
+          </svg>
+        </a>
+
+        <!-- GitHub -->
+        <a href="https://github.com/cravely" aria-label="GitHub"
+           class="flex items-center justify-center w-6 h-6 text-white no-underline opacity-80 transition-opacity duration-200 hover:opacity-100">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 0C5.4 0 0 5.4 0 12c0 5.3 3.4 9.8 8.2 11.4.6.1.8-.2.8-.5v-2c-3.3.7-4-1.6-4-1.6-.5-1.3-1.1-1.7-1.1-1.7-.9-.6.1-.6.1-.6 1 .1 1.5 1.1 1.5 1.1.9 1.5 2.3 1.1 2.9.8.1-.7.3-1.1.6-1.4-2.7-.3-5.6-1.4-5.6-6.2 0-1.4.5-2.5 1.2-3.4-.1-.3-.5-1.6.1-3.2 0 0 1-.3 3.4 1.2a11.8 11.8 0 016.2 0c2.4-1.5 3.4-1.2 3.4-1.2.6 1.6.2 2.9.1 3.2.8.9 1.2 2 1.2 3.4 0 4.8-2.9 5.9-5.6 6.2.3.3.6.9.6 1.9v2.9c0 .3.2.6.8.5C20.6 21.8 24 17.3 24 12c0-6.6-5.4-12-12-12z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </template>
+</odoo>

@@ -43,12 +43,19 @@
     font-style: normal;
 }
 
-body {
-    font-family: 'Montserrat', sans-serif !important;
+* {
+    font-family: 'Montserrat', sans-serif;
 }
 
 .roboto-condensed {
     font-family: 'Roboto Condensed', sans-serif;
+}
+
+:root {
+  --color-primary: #7abfba;       /* main brand / primary background */
+  --color-primary-dark: #8ab0ad; /* hover state */
+  --color-accent: #66a39e;           /* secondary/accent brand */
+  --color-secondary: #152e3f;
 }
 
 @tailwind base;

@@ -3,35 +3,23 @@
     <!-- Main Footer -->
     <template id="footer_custom" inherit_id="website.layout" name="Custom Footer">
         <xpath expr="//div[@id='footer']" position="replace">
-            <footer id="custom_footer" class="footer-graphy-clone">
-                <div class="footer-container">
+            <footer id="custom_footer" class="footer-graphy-clone bg-[#7abfba] text-white p-0 m-0 w-full">
+                <div class="footer-container max-w-[1200px] mx-auto pt-[60px] px-6 pb-0">
+                    
                     <!-- Main Footer Content -->
-                    <div class="footer-content">
+                    <div class="footer-content flex justify-between items-start gap-20 mb-12">
                         <!-- Left Section - Brand -->
-                        <div class="footer-brand">
-                            <t t-call="website_customizations.footer_base"/>
+                        <div class="footer-brand flex-1 max-w-[400px]">
+                            <t t-call="website_customizations.footer_left_section"/>
                         </div>
 
                         <!-- Right Section - Links -->
-                        <div class="footer-links">
-                            <!-- Product Column -->
-                            <div class="footer-column">
-                                <t t-call="website_customizations.footer_company"/>
-                            </div>
-
-                            <!-- Resources Column -->
-                            <div class="footer-column">
-                                <t t-call="website_customizations.footer_resources"/>
-                            </div>
-
-                            <!-- Company Column -->
-                            <div class="footer-column">
-                                <t t-call="website_customizations.footer_social"/>
-                            </div>
+                        <div class="footer-links flex gap-20 flex-1 justify-end">
+                            <t t-call="website_customizations.footer_right_section"/>
                         </div>
                     </div>
 
-                    <!-- Footer Bottom -->
+                    <!-- Footer Bottom (no extra margin here, handled inside template) -->
                     <div class="footer-bottom">
                         <t t-call="website_customizations.footer_bottom"/>
                     </div>
@@ -40,7 +28,7 @@
         </xpath>
     </template>
 
-    <!-- Kill leftover Odoo copyright -->
+    <!-- Remove Odoo Copyright -->
     <template id="remove_odoo_footer" inherit_id="website.layout">
         <xpath expr="//div[contains(@class,'o_footer_copyright')]" position="replace"/>
     </template>

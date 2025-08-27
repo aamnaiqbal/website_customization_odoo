@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+  <template id="footer_right_section">
+    <!-- Product Links -->
+    <div class="flex flex-col gap-5 min-w-[120px]">
+      <h3 class="text-[16px] font-semibold text-white m-0 leading-[1.2]">
+        Product
+      </h3>
+      <ul class="flex flex-col gap-3 list-none p-0 m-0">
+        <li><a href="/features" class="text-[14px] text-white no-underline opacity-80 font-normal leading-[1.4] transition-opacity duration-200 hover:opacity-100">Features</a></li>
+        <li><a href="/pricing" class="text-[14px] text-white no-underline opacity-80 font-normal leading-[1.4] transition-opacity duration-200 hover:opacity-100">Pricing</a></li>
+        <li><a href="/integrations" class="text-[14px] text-white no-underline opacity-80 font-normal leading-[1.4] transition-opacity duration-200 hover:opacity-100">Integrations</a></li>
+        <li><a href="/changelog" class="text-[14px] text-white no-underline opacity-80 font-normal leading-[1.4] transition-opacity duration-200 hover:opacity-100">Changelog</a></li>
+      </ul>
+    </div>
+
+    <!-- Resources Links -->
+    <div class="flex flex-col gap-5 min-w-[120px]">
+      <h3 class="text-[16px] font-semibold text-white m-0 leading-[1.2]">
+        Resources
+      </h3>
+      <ul class="flex flex-col gap-3 list-none p-0 m-0">
+        <li><a href="/documentation" class="text-[14px] text-white no-underline opacity-80 font-normal leading-[1.4] transition-opacity duration-200 hover:opacity-100">Documentation</a></li>
+        <li><a href="/tutorials" class="text-[14px] text-white no-underline opacity-80 font-normal leading-[1.4] transition-opacity duration-200 hover:opacity-100">Tutorials</a></li>
+        <li><a href="/blog" class="text-[14px] text-white no-underline opacity-80 font-normal leading-[1.4] transition-opacity duration-200 hover:opacity-100">Blog</a></li>
+        <li><a href="/support" class="text-[14px] text-white no-underline opacity-80 font-normal leading-[1.4] transition-opacity duration-200 hover:opacity-100">Support</a></li>
+      </ul>
+    </div>
+
+    <!-- Company Links -->
+    <div class="flex flex-col gap-5 min-w-[120px]">
+      <h3 class="text-[16px] font-semibold text-white m-0 leading-[1.2]">
+        Company
+      </h3>
+      <ul class="flex flex-col gap-3 list-none p-0 m-0">
+        <li><a href="/about" class="text-[14px] text-white no-underline opacity-80 font-normal leading-[1.4] transition-opacity duration-200 hover:opacity-100">About</a></li>
+        <li><a href="/careers" class="text-[14px] text-white no-underline opacity-80 font-normal leading-[1.4] transition-opacity duration-200 hover:opacity-100">Careers</a></li>
+        <li><a href="/contact" class="text-[14px] text-white no-underline opacity-80 font-normal leading-[1.4] transition-opacity duration-200 hover:opacity-100">Contact</a></li>
+        <li><a href="/partners" class="text-[14px] text-white no-underline opacity-80 font-normal leading-[1.4] transition-opacity duration-200 hover:opacity-100">Partners</a></li>
+      </ul>
+    </div>
+
+  </template>
+</odoo>

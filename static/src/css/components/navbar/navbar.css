@@ -96,46 +96,6 @@
     }
 }
 
-/* Remove underlines from all navbar links */
-.custom-navbar a {
-    text-decoration: none !important;
-}
-
-/* Ensure no underline on hover */
-.custom-navbar a:hover {
-    text-decoration: none !important;
-}
-
-/* Nuclear option to override Odoo's inline styles */
-a[data-oe-model][data-oe-id][data-oe-field]:hover {
-    color: white !important;
-    text-decoration: none !important;
-    background-color: #8ab0ad !important;
-}
-
-/* Target all navbar links specifically */
-.custom-navbar a:hover {
-    color: white !important;
-    text-decoration: none !important;
-    background-color: #8ab0ad !important;
-}
-
-/* Add this if you need even more specificity */
-header.custom-navbar a:hover {
-    color: white !important;
-    text-decoration: none !important;
-    background-color: #8ab0ad !important;
-}
-
-/* Remove underlines from all navbar links */
-.custom-navbar a {
-    text-decoration: none !important;
-}
-
-/* Ensure no underline on hover */
-.custom-navbar a:hover {
-    text-decoration: none !important;
-}
 
 /* Force visibility when needed */
 #mobile-menu.mobile-menu-open {

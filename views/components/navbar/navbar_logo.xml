@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <odoo>
     <template id="navbar_logo" name="Navbar Logo">
-        <a style="-webkit-tap-highlight-color: transparent !important; font-family: 'Roboto Condensed' !important; outline: none !important; background-color: transparent !important;" class="text-white text-4xl font-bold  transition-all duration-300 flex items-center" href="/">
-            <span>Cravely</span>
+        <a style="-webkit-tap-highlight-color: transparent !important; background-color: transparent !important;" class="text-white text-4xl font-bold  transition-all duration-300 flex items-center hover:no-underline" href="/" onmouseover="this.style.setProperty('color', 'white', 'important');">
+            <span class="roboto-condensed  font-bold m-0 tracking-[-0.02em] leading-[1.2]">Cravely</span>
         </a>
     </template>
 </odoo>

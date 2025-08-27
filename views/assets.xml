@@ -63,11 +63,11 @@
                   href="/website_customizations/static/src/css/components/footer/footer.css"/>
 
             <!-- Force font loading -->
-            <style>
+            <!-- <style>
                 * {
                 font-family: 'Montserrat', sans-serif !important;
                 }
-            </style>
+            </style> -->
         </xpath>
     </template>
 </odoo>
